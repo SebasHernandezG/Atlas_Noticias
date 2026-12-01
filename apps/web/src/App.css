@@ -92,3 +92,4 @@
 :root[data-theme=dark] .footer-main p,:root[data-theme=dark] .footer-bottom{color:#c4c4bd}
 :root[data-theme=dark] .footer-main nav button{color:var(--ink)}
 :root[data-theme=dark] .footer-main nav button:hover{color:#9ed0e2;border-color:#9ed0e2}
+.header-account{justify-self:end;display:flex;align-items:center;gap:10px}.header .header-logout{min-height:44px;border:1px solid var(--line);border-radius:7px;padding:8px 12px;background:transparent;color:var(--ink);font-weight:700;white-space:nowrap;cursor:pointer}.header .header-logout:hover{background:var(--line)}@media(max-width:850px){.header-account{grid-column:2;grid-row:1}}@media(max-width:520px){.header-account{gap:4px}.header .header-logout{min-height:38px;padding:7px 8px;font-size:11px}}

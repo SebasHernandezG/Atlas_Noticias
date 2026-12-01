@@ -23,7 +23,7 @@ Interfaz: http://localhost:5173. Estado de API: http://localhost:3001/api/health
 
 ## Uso por rol
 
-1. **Lector:** en «Ingresar», cree una cuenta de tipo Cliente lector y elija uno de los planes Lector, Premium o Empresa. Consulte noticias, busque por texto o palabra clave, filtre por categoría y abra el artículo para ver su ubicación.
+1. **Lector:** en «Ingresar», cree una cuenta de tipo Cliente lector y el plan Lector gratuito se asigna automáticamente. Consulte noticias, busque por texto o palabra clave, filtre por categoría y abra el artículo para ver su ubicación.
 2. **Cliente publicitario:** cree una cuenta de tipo Cliente publicitario. En «Publicidad», elija una ficha de negocio, anuncio de producto o publirreportaje; suba una imagen y guarde la pauta. Use «Pagar en línea» para abrir Stripe Checkout en modo de prueba. Tras el retorno exitoso, el sistema confirma el pago con Stripe y envía la pauta a revisión.
 3. **Administrador:** use las credenciales definidas en `.env` y ejecute `npm run seed -w @globalnews/api`. En «Administración» cree, edite, publique o elimine noticias y categorías; revise las pautas pagadas y apruébelas o rechácelas. Las pautas aprobadas aparecen señaladas como contenido patrocinado.
 
@@ -55,4 +55,5 @@ python scripts/ui_smoke.py
 ## Trabajo con asistencia de IA
 
 La interfaz y parte del código se elaboraron con apoyo de Stitch, Claude y Codex. El equipo debe revisar, comprender y poder defender la arquitectura, las consultas, la validación, la seguridad y los flujos antes de entregarlo, conforme al enunciado académico.
+
 

@@ -91,3 +91,4 @@
 :root[data-theme=dark] .account-panel .submit,:root[data-theme=dark] .packages button,:root[data-theme=dark] .ad-row .payment-action,:root[data-theme=dark] .submit{background:var(--action);border-color:var(--action);color:#fff}
 :root[data-theme=dark] .account-panel .submit:hover,:root[data-theme=dark] .packages button:hover,:root[data-theme=dark] .ad-row .payment-action:hover,:root[data-theme=dark] .submit:hover{background:var(--action-hover);border-color:var(--action-hover)}
 :root[data-theme=dark] .portal-news button:not(.news-card-bottom button),:root[data-theme=dark] .article-detail button,:root[data-theme=dark] .admin-list button,:root[data-theme=dark] .account-panel button:not(.submit):not(.mode-switch button){color:var(--ink)}
+.account-panel .password-toggle{font-size:12px;margin:0 0 8px;cursor:pointer}.account-panel .auth-hint{font-size:12px;margin:0 0 8px;color:var(--ink)}
