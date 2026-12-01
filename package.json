@@ -1,0 +1,12 @@
+{
+  "name": "globalnews",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm run dev -w @globalnews/api\" \"npm run dev -w web\"",
+    "build": "npm run build -w @globalnews/api && npm run build -w web",
+    "db:up": "docker compose up -d db",
+    "db:down": "docker compose down"
+  },
+  "devDependencies": {"concurrently": "^9.2.1"}
+}

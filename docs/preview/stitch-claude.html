@@ -1,0 +1,443 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlobalNews — Portada</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="081ffe099220bd6e===../../design-systems/globalnews/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'verde-bosque': '#2E5E3E',
+        'verde-oscuro': '#1F3D2A',
+        'dorado': '#E0A526',
+        'crema': '#F5EFDC',
+        'rojo-alerta': '#B42318',
+        'success': '#1F5031',
+        'warning': '#9C6F00',
+        'light-primary': '#2E5E3E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F3D2A',
+        'light-on-primary-container': '#F5EFDC',
+        'light-secondary': '#7C5800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEED8',
+        'light-on-secondary-container': '#422D00',
+        'light-error': '#B42318',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#690005',
+        'light-background': '#F5EFDC',
+        'light-on-background': '#1E1C10',
+        'light-surface': '#F5EFDC',
+        'light-surface-container-lowest': '#FFFBFF',
+        'light-surface-container-low': '#F7F1DE',
+        'light-surface-container': '#E8E2D0',
+        'light-surface-container-high': '#CCC6B4',
+        'light-on-surface': '#1E1C10',
+        'light-on-surface-variant': '#4A4739',
+        'light-outline': '#7B7768',
+        'light-outline-variant': '#CCC6B4',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Fraunces"', 'sans-serif'],
+        'body': ['"Nunito"', 'sans-serif'],
+        'label': ['"Nunito"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Utility Strip -->
+    <div class="bg-verde-oscuro text-light-on-primary-container border-b border-dorado">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-xs flex items-center justify-between gap-gutter-md">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Domingo, 29 de noviembre · Edición Internacional</span>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#anunciantes" class="font-label text-label-sm hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-dorado rounded-sm">
+            <span data-design-text-token="label-sm">Anunciantes</span>
+          </a>
+          <a href="#acceso" class="font-label text-label-sm hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-dorado rounded-sm">
+            <span data-design-text-token="label-sm">Iniciar sesión</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Editorial Navbar -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#portada" class="shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgNjQiIHdpZHRoPSIyODAiIGhlaWdodD0iNjQiIHJvbGU9ImltZyIgYXJpYS1sYWJlbGxlZGJ5PSJnbG9iYWxuZXdzLWxvZ28tdGl0bGUiPgogIDx0aXRsZSBpZD0iZ2xvYmFsbmV3cy1sb2dvLXRpdGxlIj5HbG9iYWxOZXdzIOKAlCBQb3J0YWwgZGUgTm90aWNpYXMgRWRpdG9yaWFsPC90aXRsZT4KICA8IS0tIEZvbmRvIHZlcmRlIGJvc3F1ZSBvcGNpb25hbCB0cmFuc3BhcmVudGUsIHBlbnNhZG8gcGFyYSBlc2NhbGFyIGVuIGZhdmljb24geSBjYWJlY2VyYSAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4LCA4KSI+CiAgICA8IS0tIEVtYmxlbWEgY2lyY3VsYXIgZGVsIGdsb2JvIGVkaXRvcmlhbCAtLT4KICAgIDxjaXJjbGUgY3g9IjI0IiBjeT0iMjQiIHI9IjIyIiBmaWxsPSIjMUYzRDJBIiBzdHJva2U9IiNFMEE1MjYiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgICA8IS0tIE1lcmlkaWFub3MgeSBwYXJhbGVsbyBtaW5pbWFsaXN0YXMgLS0+CiAgICA8ZWxsaXBzZSBjeD0iMjQiIGN5PSIyNCIgcng9IjEwIiByeT0iMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y1RUZEQyIgc3Ryb2tlLXdpZHRoPSIxLjYiIG9wYWNpdHk9IjAuODUiLz4KICAgIDxsaW5lIHgxPSIyIiB5MT0iMjQiIHgyPSI0NiIgeTI9IjI0IiBzdHJva2U9IiNGNUVGREMiIHN0cm9rZS13aWR0aD0iMS42IiBvcGFjaXR5PSIwLjg1Ii8+CiAgICA8cGF0aCBkPSJNIDYgMTQgUSAyNCAxOCA0MiAxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTBBNTI2IiBzdHJva2Utd2lkdGg9IjEuNCIvPgogICAgPHBhdGggZD0iTSA2IDM0IFEgMjQgMzAgNDIgMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0UwQTUyNiIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICA8L2c+CiAgPCEtLSBNYXJjYSB0aXBvZ3LDoWZpY2EgLS0+CiAgPHRleHQgeD0iNjgiIHk9IjM0IiBmb250LWZhbWlseT0iR2VvcmdpYSwgJ1RpbWVzIE5ldyBSb21hbicsIHNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUYzRDJBIiBsZXR0ZXItc3BhY2luZz0iLTAuNSI+R2xvYmFsPHRzcGFuIGZpbGw9IiMyRTVFM0UiPk5ld3M8L3RzcGFuPjwvdGV4dD4KICA8cmVjdCB4PSI2OCIgeT0iNDIiIHdpZHRoPSIxNDIiIGhlaWdodD0iMiIgcng9IjEiIGZpbGw9IiNFMEE1MjYiLz4KICA8dGV4dCB4PSI2OCIgeT0iNTUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI5LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM0QTQ3MzkiIGxldHRlci1zcGFjaW5nPSIxLjgiPlBFUklPRElTTU8gRU4gRVNQQcORT0w8L3RleHQ+Cjwvc3ZnPgo=" alt="GlobalNews" class="h-11 w-auto" data-stitch-original-src="e3537501067ee7ef===../../images/globalnews_logo.svg">
+        </a>
+
+        <!-- Search Bar -->
+        <form role="search" class="flex-1 max-w-md relative">
+          <label for="desktop-search" class="sr-only">Buscar noticias</label>
+          <span class="material-symbols-outlined text-title-lg text-light-outline absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+          <input id="desktop-search" type="search" placeholder="Buscar titulares, temas o autores..." class="w-full pl-10 pr-gutter-md py-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </form>
+
+        <!-- Primary CTA -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Suscribirme</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Category Navigation -->
+      <nav aria-label="Categorías editoriales" class="bg-light-surface-container-low border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-sm flex items-center gap-gutter-lg overflow-x-auto">
+          <a href="#portada" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Portada</span>
+          </a>
+          <a href="#internacional" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-gutter-xs transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Internacional</span>
+          </a>
+          <a href="#economia" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-gutter-xs transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Economía</span>
+          </a>
+          <a href="#ciencia" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-gutter-xs transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Ciencia y Clima</span>
+          </a>
+          <a href="#cultura" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-gutter-xs transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Cultura</span>
+          </a>
+          <a href="#deportes" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-gutter-xs transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Deportes</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Editorial Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Top Grid: Featured Stories (8 cols) + Live Pulse Widget & Briefs (4 cols) -->
+      <section aria-label="Noticias destacadas y pulso en vivo" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left 8 cols: Lead Story + 2 Secondary Cards -->
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+          <!-- Lead Story Card -->
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNNs-UcC_oKpElsqFRSohKKVGzDcT46eAAkSb2rOhgfXrmGuga1m0MJ0vg76a4PEe0gitOOgbzsvY-GWu1w1XlatRnlObV9cx5kLet62_XhKIYqNf0K4S6cT3WcFKL52BRxRAKesFUl_Uktg6JdSbpaCVJrqhuMpHmyHXLGwHwIs1hM77uqXbm9a7CCMGNkj-tEREiv1Ts_e2PmSr9AceQAZtk5mO45mBAe-0a5hR_G9XCDspwFQUlAnXLUTI" alt="Delegados ingresando al centro de convenciones rodeado de pinos" class="w-full h-80 object-cover" data-stitch-original-src="0b8bd74ad6bc22a8===../../images/hero_climate_summit.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <!-- COMPONENT: badge-status-alerta -->
+                <span data-component-id="badge-status-alerta" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-light-error text-light-on-error">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Última hora</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary">Ciencia y Clima</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">· Hace 14 min</span>
+              </div>
+
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">
+                Cumbre energética sella acuerdo histórico para modernizar redes limpias antes de 2032
+              </h1>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+                Treinta y dos países firmaron compromisos vinculantes de interconexión eléctrica e inversión en almacenamiento regional tras cuatro jornadas de negociación en Ginebra.
+              </p>
+
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Por Clara Mendoza · Enviada especial</span>
+                <a href="#articulo-cumbre" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+                  <span data-design-text-token="label-lg">Leer crónica</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Secondary 2-Column News Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col overflow-hidden rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlk1yNm1ULnwHkWBit561beb4fgr6HR12KCWF_pqPNDqNvwsQ0o8jMH8sgMWT4tawdZ4Ri3YSR7MM-jpcoiFzYlmK-Jn-9dxwIgjVHf9QwAeRf7kHEgsWzkoc45W9VC19ydzpG1ofmx0Jr9mOPFgjTdSiPReXXFnXvGJ6l5weqsVMCFntmSsk1OAGLI4r878iwYqwWAft62Ffw9JnDHUFOOSot56fJTalByn5jq9dWT3Hiqyv-uFKdS2nIxw" alt="Fachada clásica del distrito financiero" class="w-full h-44 object-cover" data-stitch-original-src="ed33241c80e09a9b===../../images/news_central_bank.jpg">
+              <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary">Economía</span>
+                    <!-- COMPONENT: badge-status-dorado -->
+                    <span data-component-id="badge-status-dorado" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container border border-dorado">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Exclusiva</span>
+                    </span>
+                  </div>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                    Bancos centrales coordinan marco común para pagos inmediatos
+                  </h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    Las transferencias entre divisas reducirán comisiones y tiempos de liquidación desde abril.
+                  </p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant pt-gutter-xs">Hace 1 h · Redacción Economía</span>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col overflow-hidden rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgQnytPqiq6pCDHQCF4SBs292rfXKF7EZ81aht-GFW8ADLaj76DAbTHVBSsQxbnc5smMFJ_M5EO-ibnLebR1We6a_DEI9kBbJO4NqOUZTNCPhZNJR_7ojXC0JoneUXT3luiSORDeu1Kpi8BA8gu3MkFHzh-9YqC35nqiWKId6lSDnpKTrgAhinsms3c6K8pCBq5dCaFv82ZkC-rPPrrx7_szmGEYBnBhGK7f-9PEmsX146pzKjk_BEj6Kzjew" alt="Tranvía eléctrico circulando por avenida arbolada" class="w-full h-44 object-cover" data-stitch-original-src="e6677840556bb497===../../images/news_urban_transit.jpg">
+              <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary">Ciudades</span>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                    Corredores de tranvía ligero reducen un 28% el tráfico en áreas metropolitanas
+                  </h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    Un informe comparativo de doce urbes detalla el impacto en tiempos de traslado y calidad del aire.
+                  </p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant pt-gutter-xs">Hace 2 h · Diego Salgado</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Right 4 cols: Live Utility Widget (Weather, FX, Sports) with Loading & Error States + Briefs -->
+        <aside aria-label="Pulso en vivo y breves" class="lg:col-span-4 flex flex-col gap-gutter-lg">
+
+          <!-- Live Widget Card -->
+          <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">monitoring</span>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Pulso en vivo</h2>
+              </div>
+
+              <!-- Interactive State Switcher for Prototype -->
+              <div role="group" aria-label="Estado del widget" class="inline-flex rounded bg-light-surface-container-low p-gutter-xs border border-light-outline-variant gap-gutter-xs">
+                <button type="button" data-widget-state="live" class="widget-state-btn px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm bg-light-primary text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-sm">En vivo</span>
+                </button>
+                <button type="button" data-widget-state="loading" class="widget-state-btn px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-sm">Carga</span>
+                </button>
+                <button type="button" data-widget-state="error" class="widget-state-btn px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-sm">Error</span>
+                </button>
+              </div>
+            </header>
+
+            <!-- State 1: Live Data -->
+            <div id="widget-live" class="flex flex-col gap-gutter-md">
+              <!-- Clima -->
+              <div class="flex flex-col gap-gutter-xs p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary">Clima</span>
+                  <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">wb_sunny</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Madrid · Despejado</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">19°C</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">CDMX · Nublado parcial</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">22°C</span>
+                </div>
+              </div>
+
+              <!-- Tipo de Cambio -->
+              <div class="flex flex-col gap-gutter-xs p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary">Tipo de cambio</span>
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">currency_exchange</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">USD / MXN</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$19.84</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">EUR / USD</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">1.084</span>
+                </div>
+              </div>
+
+              <!-- Marcadores Deportivos -->
+              <div class="flex flex-col gap-gutter-xs p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary">Marcadores</span>
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">sports_soccer</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Real Sociedad vs Valencia</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">2 - 1</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">América vs Tigres</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">1 - 1</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- State 2: Loading -->
+            <div id="widget-loading" class="hidden flex-col gap-gutter-md" aria-live="polite">
+              <div class="flex items-center gap-gutter-sm text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md animate-spin" aria-hidden="true">progress_activity</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Actualizando clima, divisas y marcadores...</span>
+              </div>
+              <div class="h-16 rounded bg-light-surface-container animate-pulse"></div>
+              <div class="h-16 rounded bg-light-surface-container animate-pulse"></div>
+              <div class="h-16 rounded bg-light-surface-container animate-pulse"></div>
+            </div>
+
+            <!-- State 3: Error -->
+            <div id="widget-error" class="hidden flex-col gap-gutter-md p-gutter-md rounded bg-light-error-container border border-light-error text-light-on-error-container" role="alert">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-light-error shrink-0" aria-hidden="true">error</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md">Sin conexión con el servicio</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md">No pudimos obtener los datos de clima y mercados en este momento.</p>
+                </div>
+              </div>
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="setWidgetState(&#39;live&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-error border border-light-error hover:bg-light-surface-container-low transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-error">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Reintentar</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Editorial Briefs List -->
+          <section class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface border-b border-light-outline-variant pb-gutter-sm">En breve</h2>
+            <ul class="flex flex-col gap-gutter-md divide-y divide-light-outline-variant">
+              <li class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary">Cultura</span>
+                <a href="#breve-1" class="font-title text-title-md text-light-on-surface hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+                  <span data-design-text-token="title-md">La Feria del Libro cierra con récord de asistencia juvenil</span>
+                </a>
+              </li>
+              <li class="pt-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary">Tecnología</span>
+                <a href="#breve-2" class="font-title text-title-md text-light-on-surface hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+                  <span data-design-text-token="title-md">Nuevo estándar abierto para verificación de fuentes digitales</span>
+                </a>
+              </li>
+            </ul>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="bg-verde-oscuro text-light-on-primary-container border-t-4 border-dorado mt-section">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-crema">GlobalNews</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-crema opacity-85 max-w-prose">
+            Periodismo independiente en español con cobertura internacional, análisis económico y crónica de proximidad.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-dorado">Secciones</h3>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li><a href="#internacional" class="font-body text-body-md hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-dorado"><span data-design-text-token="body-md">Internacional</span></a></li>
+            <li><a href="#economia" class="font-body text-body-md hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-dorado"><span data-design-text-token="body-md">Economía</span></a></li>
+            <li><a href="#ciencia" class="font-body text-body-md hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-dorado"><span data-design-text-token="body-md">Ciencia y Clima</span></a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-dorado">Plataforma</h3>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li><a href="#planes" class="font-body text-body-md hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-dorado"><span data-design-text-token="body-md">Planes de suscripción</span></a></li>
+            <li><a href="#anunciantes" class="font-body text-body-md hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-dorado"><span data-design-text-token="body-md">Portal de anunciantes</span></a></li>
+            <li><a href="#redaccion" class="font-body text-body-md hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-dorado"><span data-design-text-token="body-md">Principios editoriales</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-verde-bosque">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm opacity-80">© 2026 GlobalNews · Todos los derechos reservados</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm opacity-80">Edición en español</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function setWidgetState(state) {
+      const views = {
+        live: document.getElementById("widget-live"),
+        loading: document.getElementById("widget-loading"),
+        error: document.getElementById("widget-error")
+      };
+      Object.entries(views).forEach(([key, el]) => {
+        if (!el) return;
+        if (key === state) {
+          el.classList.remove("hidden");
+          el.classList.add("flex");
+        } else {
+          el.classList.add("hidden");
+          el.classList.remove("flex");
+        }
+      });
+      document.querySelectorAll(".widget-state-btn").forEach((btn) => {
+        const active = btn.getAttribute("data-widget-state") === state;
+        btn.classList.toggle("bg-light-primary", active);
+        btn.classList.toggle("text-light-on-primary", active);
+        btn.classList.toggle("text-light-on-surface-variant", !active);
+      });
+    }
+    document.querySelectorAll(".widget-state-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setWidgetState(btn.getAttribute("data-widget-state")));
+    });
+  </script>
+
+
+</body></html>

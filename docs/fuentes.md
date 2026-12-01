@@ -1,0 +1,14 @@
+# Fuentes de las noticias iniciales
+
+Estas fichas son resúmenes propios de información publicada por las entidades citadas. Los títulos, cifras y ubicaciones se contrastaron con sus fuentes primarias. El atlas de portada es una representación editorial, no un mapa geográfico a escala.
+
+| Tema | Fuente primaria | Imagen y licencia |
+| --- | --- | --- |
+| COP28: objetivo mundial de triplicar la capacidad renovable para 2030 | [ONU Cambio Climático, balance de la COP28](https://unfccc.int/cop28/5-key-takeaways) | [Unión Europea / Ryan Lim, COP28 en Dubái](https://commons.wikimedia.org/wiki/File:Participation_of_Wopke_Hoekstra,_European_Commissioner,_in_the_United_Nations_Framework_Convention_on_Climate_Change_(UNFCCC)_meeting_in_Dubai,_United_Arab_Emirates-COP28_(P-062550-00-99).jpg), CC BY 4.0. Recorte adaptable al contenedor. |
+| Reglamento de pagos instantáneos en euros | [Banco Central Europeo, Instant Payments Regulation](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html) | [Rhetos, edificio del BCE en Fráncfort](https://commons.wikimedia.org/wiki/File:EZB_und_Main_Plaza_in_Frankfurt_am_Main.jpg), CC0. |
+| Línea 1 del Metro de Bogotá: 16 km de viaducto a julio de 2026 | [Alcaldía Mayor de Bogotá, balance de obra](https://bogota.gov.co/mi-ciudad/movilidad/obras-linea-1-del-metro-de-bogota-16-kilometros-de-viaducto-2026) | [ShijiKamio, viaducto desde Portal Américas, junio de 2026](https://commons.wikimedia.org/wiki/File:Viaducto_L%C3%ADnea_1_en_Portal_Am%C3%A9ricas.jpg), CC0. Fotografía de contexto anterior al balance de julio. |
+| Acuerdo sobre Pandemias de 2025 | [OMS, adopción del acuerdo](https://www.who.int/news/item/20-05-2025-world-health-assembly-adopts-historic-pandemic-agreement-to-make-the-world-more-equitable-and-safer-from-future-pandemics) | [United States Mission Geneva, sede de la OMS](https://commons.wikimedia.org/wiki/File:World_Health_Organization_Headquarters_and_Flag.jpg), CC BY 2.0. Imagen de archivo. |
+| 26 nuevas inscripciones del Patrimonio Mundial en 2025 | [UNESCO, comunicado del comité](https://www.unesco.org/en/articles/unesco-world-heritage-26-new-sites-inscribed-0?hub=701) | [Lionel Allorge, megalitos de Carnac](https://commons.wikimedia.org/wiki/File:M%C3%A9galithes_vus_depuis_la_Maison_des_M%C3%A9galithes_%C3%A0_Carnac_le_1er_septembre_2019_-_1.jpg), CC BY-SA 3.0. Imagen de 2019 del sitio inscrito. |
+| Cinco deportes adicionales de Los Ángeles 2028 | [COI, aprobación del programa](https://www.olympics.com/ioc/news/ioc-session-approves-la28-s-proposal-for-five-additional-sports) | [Bobak Ha’Eri, Memorial Coliseum](https://commons.wikimedia.org/wiki/File:2008-0913-USCOSU-Pan01.JPG), CC BY 3.0. Imagen de archivo del estadio. |
+
+La aplicación muestra el enlace a la fuente y el crédito de la imagen en cada artículo. Las fotografías no deben interpretarse como imágenes del instante exacto de cada anuncio oficial.
