@@ -7,6 +7,18 @@ CREATE TABLE IF NOT EXISTS users (
   plan VARCHAR(20) NOT NULL DEFAULT 'reader' CHECK (plan IN ('reader','premium','business')),
   created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
+ALTER TABLE users ADD COLUMN IF NOT EXISTS plan_expires_at TIMESTAMPTZ;
+CREATE TABLE IF NOT EXISTS plan_purchases (
+  id BIGSERIAL PRIMARY KEY,
+  user_id BIGINT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  plan VARCHAR(20) NOT NULL CHECK (plan IN ('premium','business')),
+  price_cents INTEGER NOT NULL CHECK (price_cents > 0),
+  stripe_session_id TEXT NOT NULL UNIQUE,
+  status VARCHAR(20) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','paid')),
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+  paid_at TIMESTAMPTZ
+);
+CREATE INDEX IF NOT EXISTS plan_purchases_user_idx ON plan_purchases(user_id,created_at DESC);
 CREATE TABLE IF NOT EXISTS categories (
   id BIGSERIAL PRIMARY KEY,
   name VARCHAR(100) NOT NULL UNIQUE,

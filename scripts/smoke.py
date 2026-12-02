@@ -28,6 +28,7 @@ admin_token=admin['token']
 unique=uuid.uuid4().hex[:8]
 status,client=call('POST','/auth/register',{'name':'Cliente Prueba','email':f'client-{unique}@example.test','password':'Testing123!','role':'client','plan':'reader'}); assert status==201,status
 status,ad_user=call('POST','/auth/register',{'name':'Anunciante Prueba','email':f'ad-{unique}@example.test','password':'Testing123!','role':'advertiser','plan':'business'}); assert status==201,status
+assert ad_user['user']['plan']=='reader', 'El registro no debe conceder un plan de pago'
 status,_=call('POST','/categories',{'name':'Sin permiso','slug':'sin-permiso'},client['token']); assert status==403,status
 slug='prueba-'+unique
 status,cat=call('POST','/categories',{'name':'Prueba '+unique,'slug':slug},admin_token); assert status==201,status

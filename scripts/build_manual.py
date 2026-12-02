@@ -10,16 +10,16 @@ PREVIEW=ROOT/'docs'/'preview'
 W,H=A4
 c=canvas.Canvas(str(OUT),pagesize=A4)
 c.setTitle('GlobalNews — Manual de usuario')
-GREEN=HexColor('#183b2a')
-GOLD=HexColor('#a47d3a')
+GREEN=HexColor('#272a28')
+GOLD=HexColor('#19617a')
 
 def text(x,y,value,size=11,color=GREEN,font='Helvetica'):
     c.setFillColor(color);c.setFont(font,size);c.drawString(x,y,value)
 
 def page(title,subtitle,steps,image=None,crop=None):
-    c.setFillColor(HexColor('#f7f3e8'));c.rect(0,0,W,H,fill=1,stroke=0)
+    c.setFillColor(HexColor('#f3f1eb'));c.rect(0,0,W,H,fill=1,stroke=0)
     c.setFillColor(GREEN);c.rect(0,H-92,W,92,fill=1,stroke=0)
-    text(36,H-39,'GLOBALNEWS  /  MANUAL DE USUARIO',10,HexColor('#e7cf93'),'Helvetica-Bold')
+    text(36,H-39,'GLOBALNEWS  /  MANUAL DE USUARIO',10,HexColor('#ffffff'),'Helvetica-Bold')
     text(36,H-68,title,22,HexColor('#ffffff'),'Helvetica-Bold')
     text(36,H-119,subtitle,11)
     y=H-149
@@ -45,11 +45,18 @@ def page(title,subtitle,steps,image=None,crop=None):
     c.showPage()
 
 page('Consultar noticias','Flujo de cliente lector',[
-    ['Abra http://localhost:5173 y vaya a “Últimas noticias”.'],
+    ['Abra la portada y vaya a "Noticias verificadas".'],
     ['Busque un tema o seleccione una categoría. La lista viene de PostgreSQL.'],
     ['Pulse “Leer noticia y ver mapa” para consultar texto, etiquetas y ubicación.'],
-    ['En “Ingresar” puede crear una cuenta y escoger Lector, Premium o Empresa.'],
+    ['En "Mi cuenta" puede registrarse y escoger Lector, Premium o Empresa.'],
 ], 'portal-desktop.png')
+page('Planes de acceso','Registro y pago de prueba',[
+    ['Lector es gratuito y se activa al crear la cuenta.'],
+    ['Premium cuesta USD 4.99 y Empresa USD 9.99 por 30 dias.'],
+    ['Si elige un plan de pago, Stripe abre la pasarela de prueba.'],
+    ['El plan se activa solo cuando Stripe confirma el pago.'],
+    ['El acceso vence a los 30 dias; no se renueva automaticamente.'],
+], 'registro-planes.png')
 page('Artículo y mapa','Vista de noticia con ubicación',[
     ['El administrador asigna latitud, longitud y nombre de ubicación.'],
     ['El mapa carga mosaicos de OpenStreetMap por la API local.'],

@@ -3,7 +3,8 @@ import express from 'express'
 import cors from 'cors'
 import helmet from 'helmet'
 import { pool,migrate } from './db/index.js'
-import { asyncRoute,errors } from './http.js'
+import { asyncRoute } from './http.js'
+import { errors } from './middlewares/errors.js'
 import auth from './routes/auth.js'
 import categories from './routes/categories.js'
 import news from './routes/news.js'
@@ -11,6 +12,7 @@ import ads from './routes/ads.js'
 import widgets from './routes/widgets.js'
 import uploads from './routes/uploads.js'
 import map from './routes/map.js'
+import plans from './routes/plans.js'
 const app=express()
 app.use(helmet())
 app.use(cors({origin:process.env.WEB_ORIGIN??'http://localhost:5173'}))
@@ -23,6 +25,7 @@ app.use('/api/ads',ads)
 app.use('/api/widgets',widgets)
 app.use('/api/uploads',uploads)
 app.use('/api/map',map)
+app.use('/api/plans',plans)
 app.use((_req,res)=>res.status(404).json({error:'Ruta no encontrada'}))
 app.use(errors)
 export default app

@@ -23,7 +23,7 @@ Interfaz: http://localhost:5173. Estado de API: http://localhost:3001/api/health
 
 ## Uso por rol
 
-1. **Lector:** en «Ingresar», cree una cuenta de tipo Cliente lector y el plan Lector gratuito se asigna automáticamente. Consulte noticias, busque por texto o palabra clave, filtre por categoría y abra el artículo para ver su ubicación.
+1. **Lector:** en «Mi cuenta», cree una cuenta y elija Lector (gratis), Premium (USD 4.99) o Empresa (USD 9.99). La cuenta empieza como Lector; Premium y Empresa se activan solo tras confirmar el pago de prueba en Stripe. Duran 30 días y no se renuevan automáticamente. Consulte noticias, busque por texto o palabra clave, filtre por categoría y abra el artículo para ver su ubicación.
 2. **Cliente publicitario:** cree una cuenta de tipo Cliente publicitario. En «Publicidad», elija una ficha de negocio, anuncio de producto o publirreportaje; suba una imagen y guarde la pauta. Use «Pagar en línea» para abrir Stripe Checkout en modo de prueba. Tras el retorno exitoso, el sistema confirma el pago con Stripe y envía la pauta a revisión.
 3. **Administrador:** use las credenciales definidas en `.env` y ejecute `npm run seed -w @globalnews/api`. En «Administración» cree, edite, publique o elimine noticias y categorías; revise las pautas pagadas y apruébelas o rechácelas. Las pautas aprobadas aparecen señaladas como contenido patrocinado.
 
@@ -31,16 +31,19 @@ Las seis noticias iniciales cubren todas las categorías y resumen hechos docume
 
 ## Pago de prueba
 
-Agregue una clave restringida de prueba de Stripe con permiso de escritura para Checkout Sessions a `.env` y reinicie la API. Para un recorrido completo de pago, abra la interfaz mediante `http://localhost:5173` (coincide con `WEB_ORIGIN`). Stripe Checkout usa USD. Sin clave, el botón de pago responde con un error explícito y la pauta permanece en espera. Se verificó una transacción **solo de prueba**: Stripe devolvió `paid` y la pauta pasó a `pending_review`; la publicación requiere aprobación editorial. Para una implementación pública se requieren webhooks, reintentos y gestión operativa de pagos.
+Agregue una clave restringida de prueba de Stripe con permiso de escritura y lectura para Checkout Sessions a `.env` y reinicie la API. Para un recorrido local, abra `http://localhost:5173` (coincide con `WEB_ORIGIN`). Stripe Checkout usa precios base en USD y puede mostrar una conversión local. Sin clave, los botones de pago responden con un error explícito. Se verificaron **solo pagos de prueba** en la web pública: Premium se activó tras `paid`, y una pauta pasó a `pending_review` y luego a `approved` mediante el administrador. El pago de planes es por 30 días, sin renovación automática. Para uso comercial real se requieren webhooks y conciliación operativa de pautas; los planes pendientes se concilian al volver a iniciar sesión o consultar «Mi cuenta».
 
 ## Estructura y API
 
 - `apps/web`: React, Vite, interfaz adaptable, atlas, paneles de lector, publicitario y administración.
-- `apps/api/src/routes`: controladores HTTP por dominio (`auth`, `news`, `categories`, `ads`, `widgets`, `uploads`, `map`).
+- `apps/api/src/routes`: asociación de URL, middleware y controlador por dominio.
+- `apps/api/src/controllers`: validación de solicitudes y respuestas HTTP.
+- `apps/api/src/models`: consultas parametrizadas para usuarios, noticias, categorías, pautas y compras de planes.
+- `apps/api/src/services`: creación y confirmación de Checkout de planes.
+- `apps/api/src/middlewares`: JWT, autorización por rol y manejo centralizado de errores.
 - `apps/api/src/db`: esquema PostgreSQL, migración inicial y datos de demostración.
-- `apps/api/src/auth.ts` y `http.ts`: autorización por rol, validación y errores centralizados.
 
-Rutas principales: `/api/auth/register`, `/login`, `/me`; `/api/news` (filtros `q`, `category`), `/api/news/:id`; `/api/categories`; `/api/ads/packages`, `/mine`, `/:id/checkout`, `/confirm-payment`, `/review`; `/api/widgets`; `/api/uploads`; `/api/map/:z/:x/:y.png`. Las rutas protegidas usan `Authorization: Bearer <token>`.
+Rutas principales: `/api/auth/register`, `/login`, `/me`; `/api/plans`, `/plans/checkout`, `/plans/confirm`; `/api/news` (filtros `q`, `category`), `/api/news/:id`; `/api/categories`; `/api/ads/packages`, `/mine`, `/:id/checkout`, `/confirm-payment`, `/review`; `/api/widgets`; `/api/uploads`; `/api/map/:z/:x/:y.png`. Las rutas protegidas usan `Authorization: Bearer <token>`.
 
 ## Verificación
 
